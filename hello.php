@@ -54,6 +54,7 @@ echo "<br>";
 echo 'Thank you for visiting - ' . SITE_URL;
 echo "<br>";
 
+echo "<h2>Variable VS Constant</h2>"; 
 // 4. Output
 echo "Item: " . $itemName . "<br>";
 echo "Base Price: RM " . $price . "<br>";
